@@ -1,9 +1,9 @@
 {
-	"name": "skeletor-customize-palette",
-	"version": "1.0.8",
+	"name": "qb-customize-palette",
+	"version": "1.0.9",
 	"description": "Customizer interface for the Skeletor Abstract Palette",
 	"main": "index.js",
-	"homepage": "https://bitbucket.org/madebymandy/skeletor-customize-palette#readme",
+	"homepage": "https://github.com/mandytechnologies/skeletor-customize-palette",
 	"bugs": {
 		"url": "https://bitbucket.org/madebymandy/skeletor-customize-palette/issues"
 	},
@@ -16,10 +16,10 @@
 		"test": "echo \"Error: no test specified\" && exit 1"
 	},
 	"plugin_data": {
-		"title": "Skeletor Custom Palette",
-		"author": "Mandy",
-		"author_profile": "https://mandydesign.com",
-		"download_url": "https://bitbucket.org/madebymandy/skeletor-customize-palette/get/master.zip",
+		"title": "QB Custom Palette",
+		"author": "Quick Build",
+		"author_profile": "https://www.quickbuildwebsite.com/",
+		"download_url": "https://github.com/mandytechnologies/skeletor-customize-palette/archive/refs/heads/main.zip",
 		"tested": "6.3.1",
 		"requires": "5.9.0",
 		"requires_php": "8.0",
